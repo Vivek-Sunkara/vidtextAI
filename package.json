@@ -1,0 +1,23 @@
+{
+  "name": "vidtext-ai",
+  "version": "1.0.0",
+  "description": "VidText AI - Complete MERN Stack Video to Text Processing System",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "install-python": "cd backend/python && pip install -r requirements.txt",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "video-to-text",
+    "speech-recognition",
+    "speaker-diarization",
+    "summarization",
+    "AI",
+    "MERN"
+  ],
+  "author": "",
+  "license": "ISC"
+}

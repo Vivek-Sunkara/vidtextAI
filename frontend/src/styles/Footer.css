@@ -1,0 +1,27 @@
+.footer {
+  background: #2d3748;
+  color: white;
+  padding: 24px 0;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.footer p {
+  margin: 8px 0;
+  opacity: 0.9;
+}
+
+.footer p:first-child {
+  font-weight: 600;
+}
+
+.footer p:last-child {
+  font-size: 14px;
+  opacity: 0.7;
+}

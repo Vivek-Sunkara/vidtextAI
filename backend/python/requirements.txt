@@ -1,0 +1,15 @@
+whisper
+pyannote.audio
+torch
+torchaudio
+transformers
+sentencepiece
+accelerate
+demucs
+librosa
+soundfile
+numpy
+scipy
+scikit-learn
+reportlab
+python-docx

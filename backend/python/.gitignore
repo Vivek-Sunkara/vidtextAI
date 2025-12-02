@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.wav
+*.mp3
+*.mp4
+*.avi
+models/
+.cache/
